@@ -16,3 +16,5 @@ $username = $_SESSION['username'];
   <p>Welcome, <?= htmlspecialchars($username) ?>.</p>
   <p><a href="logout.php">Logout</a></p>
 </body></html>
+
+
